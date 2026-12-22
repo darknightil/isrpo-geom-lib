@@ -28,3 +28,6 @@ class SquareTestCase(unittest.TestCase):
 
     def test_perimeter_fractional(self):
         self.assertAlmostEqual(square.perimeter(1.7), 6.8)
+
+    def test_perimeter2(self):
+        self.assertEqual(square.perimeter(6), 24)
